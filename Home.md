@@ -1,0 +1,1 @@
+[Postman documentation (endpoints)](https://documenter.getpostman.com/view/6975668/SztHWjrA?version=latest)
